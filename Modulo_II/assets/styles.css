@@ -1,0 +1,147 @@
+/* estructura del body */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #8e8e8e;
+    color: #1a1a1a;
+}
+
+/* estructura del container */
+.container {
+    width: 1000%;
+    max-width: 1100px;/* realiza un ancho maximo */
+    margin: auto; /* centra en el container automaticamente */
+}
+
+/*estructura del header */
+.site-header { /* se seleciona la clase site-header */
+    background: #5f5f5f;
+    padding: 10px 0;
+    border-bottom: 3px solid #333;
+}
+
+.site-header .site-title { /* se seleciona el elemento con la clase side-header y el elemento con la clase side-titele */
+    margin: 0;
+    font-size: 2rem; /* tamaño de fuente */
+    font-weight: 400;/* grosor de la fuente */
+    font-style: italic; /* estilo de la fuente */
+    color: white;
+}
+
+.site-header nav a { /* se seleciona el elemento con la clase site-header y el elemento nav y el elemento a */
+    color: rgb(255, 255, 255);
+    margin-right: 20px; /* margen derecho */
+    text-decoration: none; /* quita el subrayado */
+    font-size: 1rem; /* tamaño de fuente */
+}
+.site-header nav a:hover { /* se seleciona el elemento con la clase site-header y el elemento nav y el elemento a cuando se pasa el mouse por encima */
+    text-decoration: underline; /* subrayado */
+}
+
+/* estructura del layout */ 
+.layout {
+    display: flex;
+    gap: 30px; /* espacio entre los elementos */
+    margin-top: 30px;
+}
+
+/* estructura principal*/
+.post {
+    flex: 3; /* ocupa 3 partes del espacio disponible */
+    background: #b3b3b3;
+    padding: 20px;
+    border-radius: 15px;/* bordes redondeados */
+    border: 2px solid #333;
+}
+
+.post h2 { /* se selecciona ele elemento h2 dentro del post */
+    margin-top: 0;
+    font-size: 28px; /* tamaño de fuente */
+    font-weight: bold;
+    font-style: italic;/* estilo de la fuente */
+}
+
+.post h3 { /* se selecciona el elemento h3 dentro del post */
+    font-size: 22px;
+    font-weight: bold;
+    font-style: italic;
+    margin-top: 25px; /* margen superior */
+}
+
+.post p, ul { /* se selecciona los elementos p y ul dentro del post */
+    font-size: 1rem;
+    line-height: 1.4;
+}
+
+/* estructura de post */
+.post blockquote {
+    padding: 15px;
+    background: #ddd;
+    border-left: 5px solid #333;
+    border-radius: 10px;
+    font-style: italic;
+    margin: 20px 0;
+}
+
+/* estructura de sidebear */
+.sidebar {
+    flex: 1.2;
+}
+
+/* estructura de card */
+.card {
+    background: #b3b3b3;
+    border: 2px solid #333;
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.card h3 { /* se selecciona h3 dentro de card */
+    font-weight: bold;
+    font-style: italic;
+    margin-top: 0;
+}
+
+.card ul { /* se selecciona ul dentro de card */
+    list-style: none;
+    padding-left: 0;
+}
+
+.card a { /* se selecciona elemento a dentro de card */
+    text-decoration: none; /* quita el subrayado */
+    color: blue;
+}
+/* estructura de la imagen */
+.imagen {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+/* estructura del footer */
+.site-footer {
+    background: #5f5f5f;
+    padding: 25px 0;
+    margin-top: 40px;
+    text-align: center;
+    border-top: 3px solid #333;
+}
+
+.site-footer a {
+    color: white;
+    text-decoration: none;
+}
+.site-footer a:hover {
+    text-decoration: underline;
+}
+
+/* estructura del small */
+.small {
+    font-size: 0.85rem; /* tamaño de fuente pequeño */
+}
+/* accesibilidad */
+.sr-only {  /* clase para elementos solo accesibles para lectores de pantalla */
+    position: absolute; /* posicionamiento absoluto */
+    left: -9999px; /* fuera de la pantalla */
+}
